@@ -73,7 +73,7 @@ usage = 'arg "<ledger>" help="Main ledger file"'
 run = "TURTLEBEAN_REAL_LEDGER={{arg(name='ledger')}} cargo nextest run --no-capture -E 'test(real_ledger)'"
 
 [tools."aqua:owenlamont/ryl"]
-version = "0.25.1"
+version = "0.30.0"
 
 [tools.aube]
 version = "2.7.2"
