@@ -1,8 +1,8 @@
-amends "package://github.com/jdx/hk/releases/download/v2.7.0/hk@2.7.0#/Config.pkl"
+amends "hk:/Config.pkl"
 
-import "package://github.com/jdx/hk/releases/download/v2.7.0/hk@2.7.0#/Builtins.pkl"
+import "hk:/Builtins.pkl"
 
-min_hk_version = "2.7.0"
+min_hk_version = "2.18.0"
 
 // mise lock writes .config/mise/locks
 exclude = List(".config/mise/locks/**", "CHANGELOG.md", "LICENSE")
@@ -27,7 +27,7 @@ local linters = new Mapping<String, Step> {
   ["check_symlinks"] = Builtins.check_symlinks
   ["detect_private_key"] = Builtins.detect_private_key
   ["fix_smart_quotes"] = Builtins.fix_smart_quotes
-  ["jactionlint"] = Builtins.jactionlint
+  ["arbitre"] = Builtins.arbitre
   // Other file types have their own linters
   ["json"] = (Builtins.oxfmt) {
     glob = List("**/*.json", "**/*.jsonc")
@@ -49,7 +49,7 @@ local linters = new Mapping<String, Step> {
 local commit_message_check = new Mapping<String, Step> {
   ["check_conventional_commit"] = Builtins.check_conventional_commit
   ["typos"] {
-    check = "typos {{commit_msg_file}}"
+    check = "typos --config .typos.toml {{commit_msg_file}}"
   }
 }
 
