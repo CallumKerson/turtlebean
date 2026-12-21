@@ -1,2 +1,6 @@
 [files]
 extend-exclude = ["CHANGELOG.md", "*.lock"]
+
+[default.extend-words]
+# jdx/arbitre, the GitHub Actions linter
+arbitre = "arbitre"
