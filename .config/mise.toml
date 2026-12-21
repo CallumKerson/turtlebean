@@ -79,7 +79,7 @@ version = "0.30.0"
 version = "v2.11.3"
 
 [tools.cargo-binstall]
-version = "1.26.2"
+version = "1.30.0"
 
 [tools.cargo-deny]
 version = "0.20.2"
