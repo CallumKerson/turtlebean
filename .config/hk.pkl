@@ -32,6 +32,7 @@ local linters = new Mapping<String, Step> {
   ["json"] = (Builtins.oxfmt) {
     glob = List("**/*.json", "**/*.jsonc")
   }
+  ["hk_validate"] = Builtins.hk_validate
   ["mixed_line_ending"] = Builtins.mixed_line_ending
   ["newlines"] = Builtins.newlines
   ["rumdl"] = Builtins.rumdl
