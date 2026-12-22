@@ -18,12 +18,18 @@ description = "Run all linter and formatter checks with hk against all files"
 run = "hk check --all --no-fail-fast"
 
 [tasks.check-auto]
-description = "Check all files on main, or only changed files on other branches"
+description = "Check all files on main or when tool config changes, otherwise only changed files"
+# A linter update or config change can fail files the branch didn't touch
 run = '''
 if [ "$(git branch --show-current)" = "main" ]; then
   mise run check-all
-else
+  exit
+fi
+git fetch origin main
+if git diff --quiet origin/main HEAD -- .config .github/arbitre.yaml .oxfmtrc.json .typos.toml deny.toml Cargo.toml Cargo.lock; then
   mise run check-pr
+else
+  mise run check-all
 fi
 '''
 
