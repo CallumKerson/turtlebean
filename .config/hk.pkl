@@ -34,8 +34,6 @@ local linters = new Mapping<String, Step> {
   }
   ["mixed_line_ending"] = Builtins.mixed_line_ending
   ["newlines"] = Builtins.newlines
-  ["pkl"] = Builtins.pkl
-  ["pkl_format"] = Builtins.pkl_format
   ["rumdl"] = Builtins.rumdl
   ["ruff"] = Builtins.ruff
   ["ruff_format"] = Builtins.ruff_format
