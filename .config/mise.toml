@@ -110,7 +110,7 @@ depends = ["aube"]
 version = "0.16"
 
 [tools.rumdl]
-version = "v0.4.2"
+version = "v0.4.3"
 
 [tools.rust]
 version = "1.99"
