@@ -267,10 +267,10 @@ signer = "sigstore-oidc:https://github.com/jdx/hk/.github/workflows/release.yml"
 repository_ids = { repository = "922514152" }
 
 [[tools.oxfmt]]
-version = "0.73.0"
-aube = { path = "mise/locks/oxfmt/0.73.0", digest = "sha256:e42eeebedd060ec6393c40caa35362b541991453b9aab2de3d33d41a0c245a62" }
+version = "0.84.0"
+aube = { path = "mise/locks/oxfmt/0.84.0", digest = "sha256:8a833c19a096554fca4db0b7c520ce1d9127d58c1683f53d32fcdd7acfda7885" }
 backend = "npm:oxfmt"
-specifiers = ["0.73.0"]
+specifiers = ["0.84.0"]
 
 [[tools.ruff]]
 version = "0.16.10"
